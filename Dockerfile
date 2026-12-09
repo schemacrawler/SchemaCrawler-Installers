@@ -1,7 +1,7 @@
 # ========================================================================
 # SchemaCrawler
 # http://www.schemacrawler.com
-# Copyright (c) 2000-2026, Sualeh Fatehi <sualeh@hotmail.com>.
+# Copyright (c) 2000-2027, Sualeh Fatehi <sualeh@hotmail.com>.
 # All rights reserved.
 # ------------------------------------------------------------------------
 #
@@ -24,7 +24,7 @@
 #
 # ========================================================================
 
-FROM schemacrawler/schemacrawler:v18.0.4
+FROM schemacrawler/schemacrawler:v18.0.5
 
 # Copy SchemaCrawler extra distribution jars from the build directory
 COPY \
