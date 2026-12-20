@@ -1,6 +1,6 @@
 project:
   name: SchemaCrawler
-  version: 18.0.5
+  version: 18.1.0
   description: Free database schema discovery and comprehension tool
   longDescription: >
     SchemaCrawler is a free database schema discovery and comprehension tool.
@@ -25,7 +25,7 @@ project:
     java:
       groupId: us.fatehi
       artifactId: schemacrawler
-      version: 17
+      version: 25
       mainClass: schemacrawler.Main
   stereotype: CLI
   tags:
