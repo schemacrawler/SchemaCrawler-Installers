@@ -24,7 +24,7 @@
 #
 # ========================================================================
 
-FROM schemacrawler/schemacrawler:v18.0.5
+FROM schemacrawler/schemacrawler:v18.1.0
 
 # Copy SchemaCrawler extra distribution jars from the build directory
 COPY \
