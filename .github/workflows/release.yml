@@ -111,7 +111,7 @@ jobs:
         mkdir ./schemacrawler-installers
         jpackage --verbose "@jpackage.cfg" "@jpackage-linux.cfg"
         mv \
-          ./schemacrawler-installers/schemacrawler_18.1.0-1_amd64.deb \
+          ./schemacrawler-installers/schemacrawler_18.1.0_amd64.deb \
           ./schemacrawler-installers/schemacrawler-18.1.0.deb
         sha256sum -b \
           ./schemacrawler-installers/schemacrawler-18.1.0.deb \
