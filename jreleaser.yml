@@ -20,7 +20,7 @@ project:
   authors:
     - Sualeh Fatehi
   vendor: SchemaCrawler - Sualeh Fatehi
-  license: EPL-1.0
+  license: EPL-2.0
   languages:
     java:
       groupId: us.fatehi
